@@ -1,0 +1,164 @@
+[
+  {
+    "id": "ACR-0001",
+    "title": "Festival Budaya Purwakarta 2026",
+    "category": "Festival",
+    "date": "15/05/2026",
+    "location": "https://maps.google.com/maps?q=Alun-alun%20Purwakarta",
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1533174000255-115b078002a3?q=80&w=800&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1533174000255-115b078002a3?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Perayaan megah kebudayaan asli Purwakarta, menampilkan pagelaran seni tradisional, kuliner, dan berbagai kerajinan lokal.",
+    "highlights": [
+      "Pertunjukan kolosal tarian tradisional",
+      "Stand bazar makanan khas lokal",
+      "Pameran seni budaya Purwakarta"
+    ],
+    "importantInfos": [
+      {
+        "label": "Tiket Masuk",
+        "keterangan": "Acara ini terbuka untuk umum dan gratis. Namun tetap patuhi protokol."
+      },
+      {
+        "label": "Parkir",
+        "keterangan": "Gunakan lahan parkir di kawasan pemerintah daerah sekitar Alun-alun."
+      }
+    ],
+    "eventSpeakers": [
+      {
+        "name": "Bupati Purwakarta",
+        "role": "Opening Speech",
+        "image": "https://randomuser.me/api/portraits/women/44.jpg"
+      },
+      {
+        "name": "Kang Dedi",
+        "role": "Budayawan",
+        "image": "https://randomuser.me/api/portraits/men/32.jpg"
+      }
+    ],
+    "eventSchedule": [
+      {
+        "time": "08:00",
+        "title": "Pawai Budaya Keliling Kota",
+        "desc": "Saksikan defile kebudayaan yang mengelilingi pusat kota menuju Alun-alun dengan berbagai kostum menarik.",
+        "speaker": "Berbagai Paguyuban"
+      },
+      {
+        "time": "10:00",
+        "title": "Pembukaan oleh Bupati",
+        "desc": "Seremoni pembukaan resmi event festival ini secara simbolis.",
+        "speaker": "Bupati Purwakarta"
+      },
+      {
+        "time": "13:00",
+        "title": "Penampilan Tari Klasik Kolosal",
+        "desc": "Ratusan penari akan tampil menunjukkan tarian khas Jawa Barat dengan iringan perkusi megah.",
+        "speaker": "Studio Seni Lokalasar"
+      },
+      {
+        "time": "19:00",
+        "title": "Pertunjukan Wayang Golek Semalam Suntuk",
+        "desc": "Tontonan klasik dengan cerita inspiratif oleh dalang ternama, cocok ditonton bersama keluarga.",
+        "speaker": "Kang Dedi"
+      }
+    ],
+    "facilities": [
+      "Toilet Umum",
+      "Mushola",
+      "Stand Kuliner",
+      "Posko Kesehatan"
+    ],
+    "testimonials": [
+      {
+        "date": "01/05/2025",
+        "user_id": "AKN-0001",
+        "rating": 5,
+        "ulasan": "",
+        "lindungi": true
+      },
+      {
+        "date": "01/05/2025",
+        "user_id": "AKN-0001",
+        "rating": 5,
+        "ulasan": "",
+        "lindungi": false
+      }
+    ],
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "tanggal": "Data tanggal belum diset"
+  },
+  {
+    "id": "ACR-0002",
+    "title": "Bazaar UMKM Plered",
+    "category": "Pameran/Bazaar",
+    "date": "20/05/2026",
+    "location": "https://maps.google.com/maps?q=Sentra%20Keramik%20Plered",
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1533900298318-6b8da08a523e?q=80&w=800&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1533900298318-6b8da08a523e?q=80&w=800&auto=format&fit=crop"
+    ],
+    "description": "Bazaar industri ekonomi kreatif masyarakat Plered, membawakan hasil kerajinan keramik terbaik dan makanan olahan lokal.",
+    "highlights": [
+      "Lebih dari 100 UMKM Plered berpartisipasi",
+      "Lelang kerajinan tembikar langka",
+      "Cooking class bersama koki lokal"
+    ],
+    "importantInfos": [
+      {
+        "label": "Waktu Buka",
+        "keterangan": "Bazaar buka dari jam 09.00 - 21:00."
+      },
+      {
+        "label": "Metode Pembayaran",
+        "keterangan": "Menerima tunai dan QRIS (Cashless)."
+      }
+    ],
+    "eventSpeakers": [
+      {
+        "name": "Asosiasi Pengrajin",
+        "role": "Ketua Sentra Keramik",
+        "image": "https://randomuser.me/api/portraits/men/85.jpg"
+      }
+    ],
+    "eventSchedule": [
+      {
+        "time": "09:00",
+        "title": "Buka Stand & Pameran Umum",
+        "desc": "Hari pertama pembukaan bazaar, cocok berburu barang dengan harga diskon pertama.",
+        "speaker": "Semua UMKM"
+      },
+      {
+        "time": "14:00",
+        "title": "Lelang Karya Seni Terbatas",
+        "desc": "Sesi penawaran untuk mendapatkan barang kerajinan tangan edisi terbatas dari pengrajin senior.",
+        "speaker": "Asosiasi Pengrajin"
+      },
+      {
+        "time": "16:00",
+        "title": "Workshop Pembuatan Keramik",
+        "desc": "Kelas interaktif singkat belajar memutar tanah liat langsung dari ahlinya.",
+        "speaker": "Instruktur Keramik Plered"
+      }
+    ],
+    "facilities": [
+      "Parkir Luas",
+      "Kawasan Ramah Anak",
+      "Toilet Bersih"
+    ],
+    "testimonials": [
+      {
+        "date": "01/04/2025",
+        "user_id": "AKN-0001",
+        "rating": 4,
+        "ulasan": "",
+        "lindungi": true
+      }
+    ],
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "tanggal": "Data tanggal belum diset"
+  }
+]

@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BNR-0001",
+    "name": "Tari Jaipong",
+    "category": "Seni Tari",
+    "image": "https://images.unsplash.com/photo-1583324113626-70df0f4deaab?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Sanggar%20Seni%20Purwakarta",
+    "description": "Tarian tradisional khas Jawa Barat yang dinamis dan atraktif. Sering ditampilkan dalam acara penyambutan tamu atau perayaan daerah.",
+    "gallery": [
+      "https://images.unsplash.com/photo-1583324113626-70df0f4deaab?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1579309605273-0d5bfa719e7a?q=80&w=800&auto=format&fit=crop"
+    ],
+    "highlights": [
+      "Gerakan dinamis dan enerjik yang memukau",
+      "Pakaian adat yang berwarna-warni",
+      "Iringan musik rampak gendang asli"
+    ],
+    "importantInfos": [
+      {
+        "label": "Jadwal Latihan",
+        "keterangan": "Latihan tari mingguan terbuka untuk umum pada hari Sabtu pkl 15.00."
+      },
+      {
+        "label": "Pakaian",
+        "keterangan": "Harap menggunakan celana santai dan membawa minum sendiri."
+      }
+    ],
+    "kegiatan": [
+      {
+        "title": "Kelas Pemula",
+        "desc": "Sesi belajar gerakan dasar Jaipong bersama instruktur berpengalaman."
+      },
+      {
+        "title": "Sesi Pementasan",
+        "desc": "Evaluasi dan simulasi pementasan mini per tiga bulan untuk para murid."
+      }
+    ],
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "sejarah": "Berdiri sejak awal tahun 1990-an dan telah mengalami berbagai pemugaran untuk melestarikan peninggalan asli suku setempat. Menjadi pusat edukasi dan penelitian budaya regional.",
+    "tokoh_terkait": [
+      {
+        "nama": "Bapak Wawan",
+        "peran": "Budayawan Sejarah"
+      },
+      {
+        "nama": "Ibu Siti",
+        "peran": "Pemandu Edukasi Lokal"
+      }
+    ],
+    "sampul": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": "BNR-0002",
+    "name": "Sate Maranggi",
+    "category": "Warisan Kuliner",
+    "image": "https://images.unsplash.com/photo-1628292882196-128c7bb86259?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Plered%2C%20Purwakarta",
+    "description": "Budaya kuliner luhur Plered Purwakarta dengan sejarah rempah dan teknik pemanggangan yang telah diwariskan turun-temurun.",
+    "gallery": [
+      "https://images.unsplash.com/photo-1628292882196-128c7bb86259?q=80&w=800&auto=format&fit=crop"
+    ],
+    "highlights": [
+      "Bumbu rempah khas yang meresap tanpa bumbu kacang",
+      "Daging yang empuk dengan potongan khas",
+      "Disajikan panas dari pemanggangan arang"
+    ],
+    "importantInfos": [
+      {
+        "label": "Penyajian",
+        "keterangan": "Paling enak disantap dengan sambal tomat kecap."
+      },
+      {
+        "label": "Ketersediaan",
+        "keterangan": "Tersebar di seluruh pelosok Purwakarta."
+      }
+    ],
+    "kegiatan": [
+      {
+        "title": "Tur Kuliner Tradisional",
+        "desc": "Berkunjung ke berbagai pusat pembuatan Sate Maranggi."
+      },
+      {
+        "title": "Membakar Sate Sendiri",
+        "desc": "Pengalaman di beberapa saung untuk membakar Sate Maranggi Anda sendiri."
+      }
+    ],
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "sejarah": "Berdiri sejak awal tahun 1990-an dan telah mengalami berbagai pemugaran untuk melestarikan peninggalan asli suku setempat. Menjadi pusat edukasi dan penelitian budaya regional.",
+    "tokoh_terkait": [
+      {
+        "nama": "Bapak Wawan",
+        "peran": "Budayawan Sejarah"
+      },
+      {
+        "nama": "Ibu Siti",
+        "peran": "Pemandu Edukasi Lokal"
+      }
+    ],
+    "sampul": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": "BNR-0003",
+    "name": "Keramik Plered",
+    "category": "Kerajinan Tangan",
+    "image": "https://images.unsplash.com/photo-1610701596007-11502861dcfa?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Desa%20Anjun%2C%20Plered",
+    "description": "Sentra keramik legendaris di Purwakarta. Proses pencetakan tanah liat menjadi kerajinan guci, pot, dan seni kriya sejak zaman kolonial.",
+    "gallery": [
+      "https://images.unsplash.com/photo-1610701596007-11502861dcfa?q=80&w=800&auto=format&fit=crop"
+    ],
+    "highlights": [
+      "Lebih dari ribuan desain motif",
+      "Proses pembuatan tradisional eksotis",
+      "Banyak spot foto dengan background gentong raksasa"
+    ],
+    "importantInfos": [
+      {
+        "label": "Ekspor",
+        "keterangan": "Banyak produk sudah diekspor ke berbagai benua."
+      },
+      {
+        "label": "Tour Pabrik",
+        "keterangan": "Beberapa warga mempersilakan tur pembuatan keramik langsung."
+      }
+    ],
+    "kegiatan": [
+      {
+        "title": "Workshop Memutar Tanah Liat",
+        "desc": "Coba langsung pengalaman membentuk tanah liat."
+      },
+      {
+        "title": "Melukis Keramik",
+        "desc": "Sesi kreatif memberi warna pada karya keramik setengah jadi."
+      }
+    ],
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "sejarah": "Berdiri sejak awal tahun 1990-an dan telah mengalami berbagai pemugaran untuk melestarikan peninggalan asli suku setempat. Menjadi pusat edukasi dan penelitian budaya regional.",
+    "tokoh_terkait": [
+      {
+        "nama": "Bapak Wawan",
+        "peran": "Budayawan Sejarah"
+      },
+      {
+        "nama": "Ibu Siti",
+        "peran": "Pemandu Edukasi Lokal"
+      }
+    ],
+    "sampul": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": "BNR-0004",
+    "name": "Menong Purwakarta",
+    "category": "Simbol Budaya",
+    "image": "https://images.unsplash.com/photo-1594589094056-11f8e132c3f7?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Pusat%20Kerajinan",
+    "description": "Ikon patung tanah liat wanita cantik khas Purwakarta yang selalu memegang ciri khas pakaian tradisional Sunda.",
+    "gallery": [
+      "https://images.unsplash.com/photo-1594589094056-11f8e132c3f7?q=80&w=800&auto=format&fit=crop"
+    ],
+    "highlights": [
+      "Tampil indah sebagai maskot kota",
+      "Melambangkan keanggunan wanita Sunda",
+      "Dimensi beragam dari gantungan kuci hingga raksasa"
+    ],
+    "importantInfos": [
+      {
+        "label": "Kepercayaan",
+        "keterangan": "Menong dipercaya melambangkan doa dan keselarasan alam."
+      }
+    ],
+    "kegiatan": [
+      {
+        "title": "Beli Suvenir Menong",
+        "desc": "Wajib beli untuk koleksi di rumah."
+      }
+    ],
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "sejarah": "Berdiri sejak awal tahun 1990-an dan telah mengalami berbagai pemugaran untuk melestarikan peninggalan asli suku setempat. Menjadi pusat edukasi dan penelitian budaya regional.",
+    "tokoh_terkait": [
+      {
+        "nama": "Bapak Wawan",
+        "peran": "Budayawan Sejarah"
+      },
+      {
+        "nama": "Ibu Siti",
+        "peran": "Pemandu Edukasi Lokal"
+      }
+    ],
+    "sampul": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=1200&auto=format&fit=crop"
+  }
+]

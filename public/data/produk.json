@@ -1,0 +1,334 @@
+[
+  {
+    "id": "PRD-0001",
+    "toko_id": "TKO-0004",
+    "nama": "Keramik Plered Motif Klasik",
+    "kategori": "Kerajinan",
+    "deskripsi": "Keramik khas Plered dengan motif klasik yang indah. Dibuat menggunakan bahan tanah liat berkualitas langsung dari pengrajin Plered asli yang terkenal sejak dulu. Cocok untuk hiasan eksterior maupun interior.",
+    "gambar": [
+      "https://images.unsplash.com/photo-1610701596007-11502861dcfa?q=80&w=800&auto=format&fit=crop"
+    ],
+    "tag": [
+      "kerajinan",
+      "dekorasi",
+      "klasik"
+    ],
+    "spesifikasi": [
+      {
+        "label": "Bahan",
+        "isi": "Tanah liat pilihan"
+      },
+      {
+        "label": "Pembuatan",
+        "isi": "Handmade"
+      }
+    ],
+    "varian": [
+      {
+        "nama": "Menong Mini (Tinggi 15 cm)",
+        "stok": 120,
+        "gambar": "https://images.unsplash.com/photo-1518112166137-84faf5340173?q=80&w=800&auto=format&fit=crop",
+        "harga_normal": 60000,
+        "harga_promo": 50000
+      },
+      {
+        "nama": "Menong Medium (Tinggi 30 cm)",
+        "stok": 45,
+        "gambar": "https://images.unsplash.com/photo-1594589094056-11f8e132c3f7?q=80&w=800&auto=format&fit=crop",
+        "harga_normal": 150000,
+        "harga_promo": 135000
+      }
+    ],
+    "status_promosi": "aktif",
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "voucher": [
+      {
+        "judul": "Diskon Flash Sale",
+        "deskripsi": "Dapatkan potongan harga hingga 20% untuk pemesanan hari ini.",
+        "syarat": "Minimal pembelian 1 item",
+        "potongan": "20%",
+        "kode_voucher": "PLERED20"
+      }
+    ],
+    "cod": true,
+    "garansi": "7 Hari",
+    "layanan_pengiriman": [
+      {
+        "pihak": "jne",
+        "layanan": "Reguler",
+        "estimasi_pengiriman": "2-3 hari",
+        "estimasi_harga": 15000
+      },
+      {
+        "pihak": "jnt",
+        "layanan": "Express",
+        "estimasi_pengiriman": "1-2 hari",
+        "estimasi_harga": 20000
+      }
+    ],
+    "berat": 500,
+    "dimensi": {
+      "panjang": 20,
+      "tinggi": 10,
+      "lebar": 15
+    },
+    "tokoUsername": "kriya-plered"
+  },
+  {
+    "id": "PRD-0002",
+    "toko_id": "TKO-0001",
+    "nama": "Simping Purwakarta Rasa Kencur",
+    "kategori": "Makanan",
+    "deskripsi": "Camilan khas Purwakarta yang renyah dan gurih dengan ekstrak kencur asli pilihan.",
+    "gambar": [
+      "https://images.unsplash.com/photo-1599599810769-bcde5a160d32?q=80&w=800&auto=format&fit=crop"
+    ],
+    "tag": [
+      "makanan",
+      "camilan",
+      "gurih"
+    ],
+    "spesifikasi": [
+      {
+        "label": "Bahan",
+        "isi": "Tepung tapioka, Kencur asli, Bumbu alami"
+      },
+      {
+        "label": "Rasa",
+        "isi": "Gurih, Kencur"
+      }
+    ],
+    "voucher_produk": [
+      {
+        "judul": "Diskon Ekstra Bahagia",
+        "deskripsi": "Gunakan voucher ini dan rasakan sensasi hemat luar biasa.",
+        "syarat": "Berlaku untuk semua pengguna aktif, tanpa batas nominal minim.",
+        "potongan": "25%",
+        "kode_voucher": "BAHAGIA25"
+      }
+    ],
+    "varian": [
+      {
+        "Rasa": "Original",
+        "Stok": 200,
+        "harga_normal": 20000,
+        "harga_promo": 15000,
+        "gambar": "https://images.unsplash.com/photo-1599599810769-bcde5a160d32?q=80&w=800&auto=format&fit=crop"
+      },
+      {
+        "Rasa": "Pedas",
+        "Stok": 150,
+        "harga_normal": 20000,
+        "harga_promo": 15000,
+        "gambar": "https://images.unsplash.com/photo-1599599810769-bcde5a160d32?q=80&w=800&auto=format&fit=crop"
+      }
+    ],
+    "status_promosi": "tidak aktif",
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "cod": true,
+    "garansi": "7 Hari",
+    "layanan_pengiriman": [
+      {
+        "pihak": "jne",
+        "layanan": "Reguler",
+        "estimasi_pengiriman": "2-3 hari",
+        "estimasi_harga": 15000
+      },
+      {
+        "pihak": "jnt",
+        "layanan": "Express",
+        "estimasi_pengiriman": "1-2 hari",
+        "estimasi_harga": 20000
+      }
+    ],
+    "berat": 500,
+    "dimensi": {
+      "panjang": 20,
+      "tinggi": 10,
+      "lebar": 15
+    },
+    "tokoUsername": "oleh-oleh-mami"
+  },
+  {
+    "id": "PRD-0003",
+    "toko_id": "TKO-0006",
+    "nama": "Kaos Purwakarta Istimewa",
+    "kategori": "Pakaian",
+    "deskripsi": "Kaos katun premium dengan desain sablon khas budaya Purwakarta.",
+    "gambar": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=800&auto=format&fit=crop"
+    ],
+    "tag": [
+      "pakaian",
+      "kaos",
+      "souvenir"
+    ],
+    "spesifikasi": [
+      {
+        "label": "Bahan",
+        "isi": "Cotton Combed 30s"
+      },
+      {
+        "label": "Sablon",
+        "isi": "Plastisol Ink"
+      }
+    ],
+    "varian": [
+      {
+        "Ukuran": "S",
+        "Stok": 20,
+        "harga_normal": 100000,
+        "harga_promo": 85000,
+        "gambar": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=800&auto=format&fit=crop"
+      },
+      {
+        "Ukuran": "M",
+        "Stok": 25,
+        "harga_normal": 100000,
+        "harga_promo": 85000,
+        "gambar": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=800&auto=format&fit=crop"
+      },
+      {
+        "Ukuran": "L",
+        "Stok": 30,
+        "harga_normal": 100000,
+        "harga_promo": 85000,
+        "gambar": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=800&auto=format&fit=crop"
+      },
+      {
+        "Ukuran": "XL",
+        "Stok": 15,
+        "harga_normal": 100000,
+        "harga_promo": 85000,
+        "gambar": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=800&auto=format&fit=crop"
+      }
+    ],
+    "status_promosi": "aktif",
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "voucher": [
+      {
+        "judul": "Diskon 10 Ribu",
+        "deskripsi": "Potongan langsung sebesar Rp 10.000 untuk Anda pecinta pakaian lokal Purwakarta.",
+        "syarat": "Minimal pembelian 1 item",
+        "potongan": 10000,
+        "kode_voucher": "HEMAT10K"
+      }
+    ],
+    "cod": true,
+    "garansi": "7 Hari",
+    "layanan_pengiriman": [
+      {
+        "pihak": "jne",
+        "layanan": "Reguler",
+        "estimasi_pengiriman": "2-3 hari",
+        "estimasi_harga": 15000
+      },
+      {
+        "pihak": "jnt",
+        "layanan": "Express",
+        "estimasi_pengiriman": "1-2 hari",
+        "estimasi_harga": 20000
+      }
+    ],
+    "berat": 500,
+    "dimensi": {
+      "panjang": 20,
+      "tinggi": 10,
+      "lebar": 15
+    },
+    "tokoUsername": "batik-purwa"
+  },
+  {
+    "id": "PRD-0004",
+    "toko_id": "TKO-0006",
+    "nama": "Batik Khas Purwakarta Motif Situ",
+    "kategori": "Pakaian Lokal",
+    "deskripsi": "Kain batik tulis motif Situ Jatiluhur berwarna elegan.",
+    "gambar": [
+      "https://images.unsplash.com/photo-1528659132514-04664a4b4946?q=80&w=800&auto=format&fit=crop"
+    ],
+    "tag": [
+      "pakaian",
+      "batik",
+      "kerajinan"
+    ],
+    "spesifikasi": [
+      {
+        "label": "Bahan",
+        "isi": "Katun Prima"
+      }
+    ],
+    "voucher_produk": [
+      {
+        "judul": "Diskon Ekstra Bahagia",
+        "deskripsi": "Gunakan voucher ini dan rasakan sensasi hemat luar biasa.",
+        "syarat": "Berlaku untuk semua pengguna aktif, tanpa batas nominal minim.",
+        "potongan": "25%",
+        "kode_voucher": "BAHAGIA25"
+      }
+    ],
+    "varian": [
+      {
+        "Warna": "Merah",
+        "Motif": "Polos",
+        "Ukuran": "Kecil",
+        "Stok": 10,
+        "harga_normal": 180000,
+        "harga_promo": 150000,
+        "gambar": "https://images.unsplash.com/photo-1528659132514-04664a4b4946?q=80&w=800&auto=format&fit=crop"
+      },
+      {
+        "Warna": "Merah",
+        "Motif": "Bercorak",
+        "Ukuran": "Kecil",
+        "Stok": 5,
+        "harga_normal": 250000,
+        "harga_promo": 200000,
+        "gambar": "https://images.unsplash.com/photo-1528659132514-04664a4b4946?q=80&w=800&auto=format&fit=crop"
+      },
+      {
+        "Warna": "Kuning",
+        "Motif": "Abstrak",
+        "Ukuran": "Besar",
+        "Stok": 2,
+        "harga_normal": 300000,
+        "harga_promo": 300000,
+        "gambar": "https://images.unsplash.com/photo-1528659132514-04664a4b4946?q=80&w=800&auto=format&fit=crop"
+      },
+      {
+        "Warna": "Hijau",
+        "Motif": "Polos",
+        "Ukuran": "Sedang",
+        "Stok": 8,
+        "harga_normal": 190000,
+        "harga_promo": 160000,
+        "gambar": "https://images.unsplash.com/photo-1528659132514-04664a4b4946?q=80&w=800&auto=format&fit=crop"
+      }
+    ],
+    "status_promosi": "tidak aktif",
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "cod": true,
+    "garansi": "7 Hari",
+    "layanan_pengiriman": [
+      {
+        "pihak": "jne",
+        "layanan": "Reguler",
+        "estimasi_pengiriman": "2-3 hari",
+        "estimasi_harga": 15000
+      },
+      {
+        "pihak": "jnt",
+        "layanan": "Express",
+        "estimasi_pengiriman": "1-2 hari",
+        "estimasi_harga": 20000
+      }
+    ],
+    "berat": 500,
+    "dimensi": {
+      "panjang": 20,
+      "tinggi": 10,
+      "lebar": 15
+    },
+    "tokoUsername": "batik-purwa"
+  }
+]

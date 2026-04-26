@@ -1,0 +1,131 @@
+[
+  {
+    "id": "GHD-0001",
+    "name": "Car Free Day Situ Buleud",
+    "category": "Kesehatan & Olahraga",
+    "image": "https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Kawasan%20Situ%20Buleud",
+    "description": "Kegiatan rutin santai di minggu pagi untuk lari, senam, atau sekadar berjalan kaki mengitari danau indah Situ Buleud bersama teman dan keluarga.",
+    "gallery": [
+      "https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1530549387789-4c1017266635?q=80&w=800&auto=format&fit=crop"
+    ],
+    "highlights": [
+      "Jalur lari mengelilingi udara segar danau",
+      "Area senam massal dengan instruktur lokal",
+      "Bebas dari polusi kendaraan di Minggu pagi"
+    ],
+    "aktivitas": [
+      {
+        "title": "Lari Pagi",
+        "desc": "Bisa jogging mengelilingi ring sekitar Situ Buleud sejuk."
+      },
+      {
+        "title": "Kuliner Pagi",
+        "desc": "Mencicipi sarapan bubur ayam atau surabi di pinggiran luar area."
+      }
+    ],
+    "fasilitas": [
+      "Area Jogging Track",
+      "Toilet Umum Terjaga",
+      "Taman Duduk Santai",
+      "Pos Layanan Darurat"
+    ],
+    "importantInfos": [
+      {
+        "label": "Jam Berlaku",
+        "keterangan": "CFD dilaksanakan setiap Minggu pukul 06.00 - 09:00."
+      },
+      {
+        "label": "Aturan Hewan Peliharaan",
+        "keterangan": "Diperbolehkan membawa hewan asal kotoran selalu dibersihkan (Pabrik khusus)."
+      }
+    ],
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w"
+  },
+  {
+    "id": "GHD-0002",
+    "name": "Nongkrong Malam di Alun-Alun",
+    "category": "Bersantai",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Alun-Alun%20Purwakarta",
+    "description": "Menikmati suasana malam asri khas kota di Alun-Alun Purwakarta. Sering dimanfaatkan anak muda untuk berkumpul dan bersosialisasi.",
+    "gallery": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800&auto=format&fit=crop"
+    ],
+    "highlights": [
+      "Kerlap-kerlip lampu kota yang asri pada malam hari",
+      "Banyak spot lesehan di rumput sintesis yang nyaman",
+      "Udara kota segar berkat banyak pepohonan"
+    ],
+    "aktivitas": [
+      {
+        "title": "Bersantai Lepas Penat",
+        "desc": "Duduk-duduk santai menikmati semilir angin malam selepas kerja."
+      },
+      {
+        "title": "Naik Odong-Odong",
+        "desc": "Kegiatan seru mengitari seputaran alun alun naik kendaraan hias."
+      }
+    ],
+    "fasilitas": [
+      "Rumput Sintetis",
+      "Pedagang Asongan Terkontrol",
+      "Penerangan Taman",
+      "Area Parkir Resmi"
+    ],
+    "importantInfos": [
+      {
+        "label": "Waktu Tutup",
+        "keterangan": "Harap bubar sebelum larut malam (pkl 23.00) agar tidak mengganggu ketertiban."
+      },
+      {
+        "label": "Kebersihan",
+        "keterangan": "Dilarang membuang sampah sembarangan di rumput buatan."
+      }
+    ],
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w"
+  },
+  {
+    "id": "GHD-0003",
+    "name": "Bazaar & Night Market",
+    "category": "Belanja",
+    "image": "https://images.unsplash.com/photo-1533900298318-6b8da08a523e?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Kawasan%20Pasar%20Baru",
+    "description": "Pasar malam yang meriah di akhir pekan. Cocok untuk mencari pakaian, mainan, hingga menikmati jajanan khas Purwakarta sambil jalan-jalan santai.",
+    "gallery": [
+      "https://images.unsplash.com/photo-1533900298318-6b8da08a523e?q=80&w=800&auto=format&fit=crop"
+    ],
+    "highlights": [
+      "Berbagai jajanan kaki lima khas Purwakarta dan modern",
+      "Penjual pakaian lokal dengan diskon besar-besaran",
+      "Terdapat panggung hiburan musik rakyat"
+    ],
+    "aktivitas": [
+      {
+        "title": "Wisata Belanja",
+        "desc": "Berburu baju dan celana diskonan akhir bulan."
+      },
+      {
+        "title": "Kuliner Murah",
+        "desc": "Jajan berbagai sosis bakar, telor gulung, dan dimsum."
+      }
+    ],
+    "fasilitas": [
+      "Kios Tenda",
+      "Area Makan Bersama",
+      "Tempat Sampah Temporer"
+    ],
+    "importantInfos": [
+      {
+        "label": "Parkiran",
+        "keterangan": "Cukup padat, disarankan datang menggunakan sepeda motor."
+      },
+      {
+        "label": "Sistem Pembayaran",
+        "keterangan": "Bawa uang tunai lebih karena beberapa stand belum support pembayaran digital."
+      }
+    ],
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w"
+  }
+]

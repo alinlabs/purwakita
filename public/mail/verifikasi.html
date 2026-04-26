@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verifikasi Email PurwaKita</title>
+  <style>
+    /* Reset styles */
+    body, p, h1, h2, h3, h4, h5, h6 { margin: 0; padding: 0; }
+    body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { -ms-interpolation-mode: bicubic; border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
+    
+    /* Email specific classes */
+    .em_wrapper { width: 100% !important; max-width: 600px !important; margin: 0 auto !important; }
+  </style>
+</head>
+<body style="margin: 0; padding: 0; background-color: #f8fafc; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;">
+  
+  <table width="100%" border="0" cellspacing="0" cellpadding="0" bgcolor="#f8fafc" style="width: 100%; background-color: #f8fafc;">
+    <tr>
+      <td align="center" valign="top" style="padding: 40px 15px;">
+        
+        <!-- MAIN CONTAINER -->
+        <table border="0" cellspacing="0" cellpadding="0" class="em_wrapper" style="width: 100%; max-width: 600px; background-color: #ffffff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+          
+          <!-- HEADER / BANNER -->
+          <tr>
+            <td align="center" valign="middle" bgcolor="#5C4C3C" style="background-color: #5C4C3C; padding: 40px 20px;">
+              <table border="0" cellspacing="0" cellpadding="0" style="margin: 0 auto;">
+                <tr>
+                  <td align="center" style="padding-right: 12px;">
+                    <img src="https://i.imgur.com/lQvRq1x.png" alt="PurwaKita Icon" style="height: 48px; width: auto; display: block; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));">
+                  </td>
+                  <td align="center">
+                    <img src="https://i.imgur.com/qqu1sUY.png" alt="PurwaKita" style="height: 28px; width: auto; display: block; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));">
+                  </td>
+                </tr>
+              </table>
+              <p style="color: #e2e8f0; font-size: 15px; margin: 18px 0 0 0; font-weight: 500;">Eksplorasi Keajaiban Purwakarta</p>
+            </td>
+          </tr>
+          
+          <!-- CONTENT AREA -->
+          <tr>
+            <td align="left" valign="top" style="padding: 40px 40px 30px 40px; background-color: #ffffff;">
+              <h2 style="color: #1e293b; font-size: 22px; margin: 0 0 20px 0; font-weight: 600;">Halo, {{to_name}}! 👋</h2>
+              
+              <p style="color: #475569; font-size: 16px; line-height: 1.6; margin: 0 0 25px 0;">
+                Terima kasih telah bersama <strong>PurwaKita</strong>. Untuk memastikan keamanan akun Anda, silakan gunakan kode rahasia (OTP) berikut untuk memverifikasi permintaan {{email_context}} Anda.
+              </p>
+              
+              <!-- OTP BOX -->
+              <table width="100%" border="0" cellspacing="0" cellpadding="0" style="margin: 0 0 25px 0;">
+                <tr>
+                  <td align="center" style="background-color: #f8fafc; border: 2px dashed #cbd5e1; border-radius: 8px; padding: 25px 20px;">
+                    <span style="font-size: 36px; font-weight: bold; color: #5C4C3C; letter-spacing: 10px; display: block; text-align: center;">{{otp_code}}</span>
+                  </td>
+                </tr>
+              </table>
+              
+              <p style="color: #64748b; font-size: 15px; line-height: 1.6; margin: 0 0 20px 0;">
+                Kode OTP ini hanya berlaku selama <strong>2 menit</strong>. Jangan pernah memberikan kode ini kepada siapapun, termasuk pihak yang mengatasnamakan PurwaKita.
+              </p>
+              
+              <p style="color: #475569; font-size: 16px; line-height: 1.6; margin: 0;">
+                Salam hangat,<br>
+                <strong>Tim PurwaKita</strong>
+              </p>
+            </td>
+          </tr>
+          
+          <!-- DIVIDER -->
+          <tr>
+            <td align="center" style="padding: 0 40px;">
+              <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td style="border-top: 1px solid #e2e8f0; height: 1px; font-size: 0px; line-height: 0px;">&nbsp;</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          
+          <!-- FOOTER -->
+          <tr>
+            <td align="center" valign="top" style="padding: 25px 40px 30px 40px; background-color: #ffffff;">
+              <p style="color: #94a3b8; font-size: 12px; line-height: 1.5; margin: 0;">
+                Email ini dikirimkan secara otomatis oleh sistem PurwaKita. Harap tidak membalas email ini.<br>
+                &copy; 2026 PurwaKita. Hak Cipta Dilindungi Undang-Undang.
+              </p>
+            </td>
+          </tr>
+          
+        </table>
+        <!-- END MAIN CONTAINER -->
+        
+      </td>
+    </tr>
+  </table>
+  
+</body>
+</html>

@@ -1,0 +1,618 @@
+[
+  {
+    "id": "PNG-0001",
+    "name": "Harper Purwakarta",
+    "category": "Hotel Bintang 4",
+    "rating": 4.6,
+    "reviews": 850,
+    "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Bungursari%2C%20Purwakarta",
+    "description": "Hotel bintang 4 dengan fasilitas lengkap dan pelayanan terbaik di Purwakarta.",
+    "gallery": [
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=800&auto=format&fit=crop"
+    ],
+    "highlights": [
+      "Pemandangan alam yang asri dan sejuk",
+      "Spot foto instagramable di setiap sudut",
+      "Fasilitas umum terawat dengan sangat baik",
+      "Ramah anak dan cocok untuk keluarga",
+      "Kuliner lezat dengan harga terjangkau",
+      "Aksesibilitas yang sangat mudah"
+    ],
+    "importantInfos": [
+      {
+        "label": "Waktu Terbaik",
+        "keterangan": "Pagi hari (06:00 - 09:00) atau sore hari menghindari terik matahari."
+      },
+      {
+        "label": "Peraturan",
+        "keterangan": "Dilarang membuang sampah sembarangan dan wajib menjaga kelestarian alam."
+      },
+      {
+        "label": "Saran Tambahan",
+        "keterangan": "Kenakan pakaian yang nyaman dan bawa payung/jas hujan saat musim hujan."
+      }
+    ],
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "kamar": [
+      {
+        "id": "r1",
+        "name": "Superior Room",
+        "capacity": 2,
+        "bed": "1 Double / 2 Single",
+        "desc": "Kamar nyaman dengan pemandangan kota, cocok untuk wisatawan atau pebisnis.",
+        "image": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&q=80&w=800",
+        "details": "- Luas 24 sqm - WiFi Gratis - TV Layar Datar - Pembuat Kopi/Teh",
+        "harga_normal": 650000,
+        "harga_promo": 650000
+      },
+      {
+        "id": "r2",
+        "name": "Deluxe Room",
+        "capacity": 2,
+        "bed": "1 King Bed",
+        "desc": "Kamar lebih luas dengan fasilitas premium dan area duduk bersantai.",
+        "image": "https://images.unsplash.com/photo-1582719478250-c89afe4dc81b?auto=format&fit=crop&q=80&w=800",
+        "details": "- Luas 32 sqm - Pemandangan Kolam Renang - Bathtub - Akses Lounge",
+        "harga_normal": 850000,
+        "harga_promo": 850000
+      }
+    ],
+    "voucher": [
+      {
+        "id_voucher": 1,
+        "judul": "Diskon Member",
+        "deskripsi": "Promo khusus bagi member yang merayakan hari ulang tahun dengan potongan harga spesial.",
+        "potongan": "15%",
+        "syarat": [
+          "Khusus member terdaftar",
+          "Berlaku saat hari ulang tahun",
+          "Wajib menunjukkan KTP"
+        ],
+        "code_voucher": "123VCR321"
+      },
+      {
+        "id_voucher": 2,
+        "judul": "Promo Weekend",
+        "deskripsi": "Penawaran spesial akhir pekan untuk semua pelanggan dengan minimal transaksi tertentu.",
+        "potongan": "20000",
+        "syarat": [
+          "Berlaku Sabtu & Minggu",
+          "Minimal transaksi Rp100.000"
+        ],
+        "code_voucher": "WKND10"
+      }
+    ],
+    "testimoni": [
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 5,
+        "ulasan": "Tempat yang sangat luar biasa! Fasilitas lengkap dan pemandangan memukau. Sangat direkomendasikan.",
+        "lindungi": true
+      },
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 4,
+        "ulasan": "Pelayanan ramah dan bersih. Harga yang ditawarkan juga sangat sepadan.",
+        "lindungi": false
+      },
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 5,
+        "ulasan": "Pengalaman tak terlupakan. Akses menuju lokasi sangat mudah. Pasti kembali lagi!",
+        "lindungi": false
+      }
+    ]
+  },
+  {
+    "id": "PNG-0002",
+    "name": "Hidden Valley Hills",
+    "category": "Resort & Villa",
+    "rating": 4.7,
+    "reviews": 420,
+    "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Sukatani%2C%20Purwakarta",
+    "description": "Resort eksklusif dengan pemandangan alam yang menakjubkan.",
+    "gallery": [
+      "https://images.unsplash.com/photo-1582719508461-905c673771fd?q=80&w=800&auto=format&fit=crop"
+    ],
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "importantInfos": [
+      {
+        "label": "Jam Operasional",
+        "keterangan": "Setiap hari 08:00 - 20:00"
+      },
+      {
+        "label": "Tiket",
+        "keterangan": "Gratis / Sesuai Layanan"
+      }
+    ],
+    "kamar": [
+      {
+        "id": "r3",
+        "name": "Valley View Room",
+        "capacity": 2,
+        "bed": "1 Queen Bed",
+        "desc": "Kamar dengan balkon privat menghadap langsung ke perbukitan indah.",
+        "image": "https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&q=80&w=800",
+        "details": "- Balkon Pribadi - Termasuk Sarapan - AC - Water Heater",
+        "harga_normal": 850000,
+        "harga_promo": 850000
+      },
+      {
+        "id": "r4",
+        "name": "Family Villa",
+        "capacity": 4,
+        "bed": "2 Queen Beds",
+        "desc": "Villa luas yang dirancang khusus untuk liburan keluarga yang tak terlupakan.",
+        "image": "https://images.unsplash.com/photo-1588880331179-bc9b93a8cb65?auto=format&fit=crop&q=80&w=800",
+        "details": "- 2 Kamar Tidur - Ruang Keluarga - Dapur Kecil - Kolam Pribadi Mini",
+        "harga_normal": 1500000,
+        "harga_promo": 1500000
+      }
+    ],
+    "voucher": [
+      {
+        "judul": "Diskon Ekstra Bahagia",
+        "deskripsi": "Gunakan voucher ini dan rasakan sensasi hemat luar biasa.",
+        "syarat": "Berlaku untuk semua pengguna aktif, tanpa batas nominal minim.",
+        "potongan": "25%",
+        "kode_voucher": "BAHAGIA25"
+      }
+    ],
+    "sorotan": [
+      "Fasilitas Lengkap",
+      "Pemandangan Eksotis",
+      "Akses Mudah & Strategis",
+      "Harga Sangat Terjangkau"
+    ],
+    "testimoni": [
+      {
+        "user_id": "u1",
+        "rating": 5,
+        "ulasan": "Luar biasa! Fasilitasnya sangat bagus dan pemandangannya memukau.",
+        "date": "15/04/2026",
+        "lindungi": true
+      },
+      {
+        "user_id": "u2",
+        "rating": 4,
+        "ulasan": "Tempatnya asik banget buat kumpul-kumpul bareng keluarga.",
+        "date": "18/04/2026",
+        "lindungi": false
+      }
+    ]
+  },
+  {
+    "id": "PNG-0003",
+    "name": "Prime Plaza Hotel",
+    "category": "Hotel Bintang 4",
+    "rating": 4.5,
+    "reviews": 1200,
+    "image": "https://images.unsplash.com/photo-1542314831-c6a4d14d8c53?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Kota%20Bukit%20Indah%2C%20Purwakarta",
+    "description": "Hotel bisnis dan rekreasi yang nyaman di kawasan industri.",
+    "gallery": [
+      "https://images.unsplash.com/photo-1542314831-c6a4d14d8c53?q=80&w=800&auto=format&fit=crop"
+    ],
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "importantInfos": [
+      {
+        "label": "Jam Operasional",
+        "keterangan": "Setiap hari 08:00 - 20:00"
+      },
+      {
+        "label": "Tiket",
+        "keterangan": "Gratis / Sesuai Layanan"
+      }
+    ],
+    "kamar": [
+      {
+        "id": "kmr1",
+        "nama": "Suite Mewah Nyaman",
+        "gambar": [
+          "https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=2070&auto=format&fit=crop"
+        ],
+        "harga_normal": 750000,
+        "harga_promo": 500000,
+        "fasilitas": [
+          "Smart TV",
+          "AC Premium",
+          "Kamar Mandi Dalam",
+          "Kulkas Mini"
+        ],
+        "kapasitas": "3 Orang",
+        "kasur": "1 King Bed + 1 Single Bed"
+      }
+    ],
+    "voucher": [
+      {
+        "judul": "Diskon Ekstra Bahagia",
+        "deskripsi": "Gunakan voucher ini dan rasakan sensasi hemat luar biasa.",
+        "syarat": "Berlaku untuk semua pengguna aktif, tanpa batas nominal minim.",
+        "potongan": "25%",
+        "kode_voucher": "BAHAGIA25"
+      }
+    ],
+    "sorotan": [
+      "Fasilitas Lengkap",
+      "Pemandangan Eksotis",
+      "Akses Mudah & Strategis",
+      "Harga Sangat Terjangkau"
+    ],
+    "testimoni": [
+      {
+        "user_id": "u1",
+        "rating": 5,
+        "ulasan": "Luar biasa! Fasilitasnya sangat bagus dan pemandangannya memukau.",
+        "date": "15/04/2026",
+        "lindungi": true
+      },
+      {
+        "user_id": "u2",
+        "rating": 4,
+        "ulasan": "Tempatnya asik banget buat kumpul-kumpul bareng keluarga.",
+        "date": "18/04/2026",
+        "lindungi": false
+      }
+    ]
+  },
+  {
+    "id": "PNG-0004",
+    "name": "Porlak Ecopark & Resort",
+    "category": "Glamping",
+    "rating": 4.8,
+    "reviews": 320,
+    "image": "https://images.unsplash.com/photo-1510798831971-661eb04b3739?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Bojong",
+    "description": "Pengalaman glamping eksklusif menyatu dengan pesona pegunungan.",
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "importantInfos": [
+      {
+        "label": "Jam Operasional",
+        "keterangan": "Setiap hari 08:00 - 20:00"
+      },
+      {
+        "label": "Tiket",
+        "keterangan": "Gratis / Sesuai Layanan"
+      }
+    ],
+    "kamar": [
+      {
+        "id": "kmr1",
+        "nama": "Suite Mewah Nyaman",
+        "gambar": [
+          "https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=2070&auto=format&fit=crop"
+        ],
+        "harga_normal": 750000,
+        "harga_promo": 500000,
+        "fasilitas": [
+          "Smart TV",
+          "AC Premium",
+          "Kamar Mandi Dalam",
+          "Kulkas Mini"
+        ],
+        "kapasitas": "3 Orang",
+        "kasur": "1 King Bed + 1 Single Bed"
+      }
+    ],
+    "voucher": [
+      {
+        "judul": "Diskon Ekstra Bahagia",
+        "deskripsi": "Gunakan voucher ini dan rasakan sensasi hemat luar biasa.",
+        "syarat": "Berlaku untuk semua pengguna aktif, tanpa batas nominal minim.",
+        "potongan": "25%",
+        "kode_voucher": "BAHAGIA25"
+      }
+    ],
+    "sorotan": [
+      "Fasilitas Lengkap",
+      "Pemandangan Eksotis",
+      "Akses Mudah & Strategis",
+      "Harga Sangat Terjangkau"
+    ],
+    "testimoni": [
+      {
+        "user_id": "u1",
+        "rating": 5,
+        "ulasan": "Luar biasa! Fasilitasnya sangat bagus dan pemandangannya memukau.",
+        "date": "15/04/2026",
+        "lindungi": true
+      },
+      {
+        "user_id": "u2",
+        "rating": 4,
+        "ulasan": "Tempatnya asik banget buat kumpul-kumpul bareng keluarga.",
+        "date": "18/04/2026",
+        "lindungi": false
+      }
+    ]
+  },
+  {
+    "id": "PNG-0005",
+    "name": "Grand Situ Buleud Hotel",
+    "category": "Hotel Bintang 3",
+    "rating": 4.4,
+    "reviews": 920,
+    "image": "https://images.unsplash.com/photo-1551882547-ff40c0d5bf8f?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Pusat%20Kota",
+    "description": "Lokasi super strategis tepat di jantung kota berhadapan dengan air mancur.",
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "importantInfos": [
+      {
+        "label": "Jam Operasional",
+        "keterangan": "Setiap hari 08:00 - 20:00"
+      },
+      {
+        "label": "Tiket",
+        "keterangan": "Gratis / Sesuai Layanan"
+      }
+    ],
+    "kamar": [
+      {
+        "id": "kmr1",
+        "nama": "Suite Mewah Nyaman",
+        "gambar": [
+          "https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=2070&auto=format&fit=crop"
+        ],
+        "harga_normal": 750000,
+        "harga_promo": 500000,
+        "fasilitas": [
+          "Smart TV",
+          "AC Premium",
+          "Kamar Mandi Dalam",
+          "Kulkas Mini"
+        ],
+        "kapasitas": "3 Orang",
+        "kasur": "1 King Bed + 1 Single Bed"
+      }
+    ],
+    "voucher": [
+      {
+        "judul": "Diskon Ekstra Bahagia",
+        "deskripsi": "Gunakan voucher ini dan rasakan sensasi hemat luar biasa.",
+        "syarat": "Berlaku untuk semua pengguna aktif, tanpa batas nominal minim.",
+        "potongan": "25%",
+        "kode_voucher": "BAHAGIA25"
+      }
+    ],
+    "sorotan": [
+      "Fasilitas Lengkap",
+      "Pemandangan Eksotis",
+      "Akses Mudah & Strategis",
+      "Harga Sangat Terjangkau"
+    ],
+    "testimoni": [
+      {
+        "user_id": "u1",
+        "rating": 5,
+        "ulasan": "Luar biasa! Fasilitasnya sangat bagus dan pemandangannya memukau.",
+        "date": "15/04/2026",
+        "lindungi": true
+      },
+      {
+        "user_id": "u2",
+        "rating": 4,
+        "ulasan": "Tempatnya asik banget buat kumpul-kumpul bareng keluarga.",
+        "date": "18/04/2026",
+        "lindungi": false
+      }
+    ]
+  },
+  {
+    "id": "PNG-0006",
+    "name": "Villa Hijau Jatiluhur",
+    "category": "Private Villa",
+    "rating": 4.7,
+    "reviews": 115,
+    "image": "https://images.unsplash.com/photo-1505577058444-a3ad90d2e850?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Jatiluhur",
+    "description": "Villa privat luas yang cocok untuk rombongan keluarga dengan view danau.",
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "importantInfos": [
+      {
+        "label": "Jam Operasional",
+        "keterangan": "Setiap hari 08:00 - 20:00"
+      },
+      {
+        "label": "Tiket",
+        "keterangan": "Gratis / Sesuai Layanan"
+      }
+    ],
+    "kamar": [
+      {
+        "id": "kmr1",
+        "nama": "Suite Mewah Nyaman",
+        "gambar": [
+          "https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=2070&auto=format&fit=crop"
+        ],
+        "harga_normal": 750000,
+        "harga_promo": 500000,
+        "fasilitas": [
+          "Smart TV",
+          "AC Premium",
+          "Kamar Mandi Dalam",
+          "Kulkas Mini"
+        ],
+        "kapasitas": "3 Orang",
+        "kasur": "1 King Bed + 1 Single Bed"
+      }
+    ],
+    "voucher": [
+      {
+        "judul": "Diskon Ekstra Bahagia",
+        "deskripsi": "Gunakan voucher ini dan rasakan sensasi hemat luar biasa.",
+        "syarat": "Berlaku untuk semua pengguna aktif, tanpa batas nominal minim.",
+        "potongan": "25%",
+        "kode_voucher": "BAHAGIA25"
+      }
+    ],
+    "sorotan": [
+      "Fasilitas Lengkap",
+      "Pemandangan Eksotis",
+      "Akses Mudah & Strategis",
+      "Harga Sangat Terjangkau"
+    ],
+    "testimoni": [
+      {
+        "user_id": "u1",
+        "rating": 5,
+        "ulasan": "Luar biasa! Fasilitasnya sangat bagus dan pemandangannya memukau.",
+        "date": "15/04/2026",
+        "lindungi": true
+      },
+      {
+        "user_id": "u2",
+        "rating": 4,
+        "ulasan": "Tempatnya asik banget buat kumpul-kumpul bareng keluarga.",
+        "date": "18/04/2026",
+        "lindungi": false
+      }
+    ]
+  },
+  {
+    "id": "PNG-0007",
+    "name": "Bamboo House Parang",
+    "category": "Guesthouse",
+    "rating": 4.9,
+    "reviews": 560,
+    "image": "https://images.unsplash.com/photo-1587061949409-02df41d5e562?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Tegalwaru",
+    "description": "Sensasi menginap di rumah bambu alami dan homy cocok untuk backpacker.",
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "importantInfos": [
+      {
+        "label": "Jam Operasional",
+        "keterangan": "Setiap hari 08:00 - 20:00"
+      },
+      {
+        "label": "Tiket",
+        "keterangan": "Gratis / Sesuai Layanan"
+      }
+    ],
+    "kamar": [
+      {
+        "id": "kmr1",
+        "nama": "Suite Mewah Nyaman",
+        "gambar": [
+          "https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=2070&auto=format&fit=crop"
+        ],
+        "harga_normal": 750000,
+        "harga_promo": 500000,
+        "fasilitas": [
+          "Smart TV",
+          "AC Premium",
+          "Kamar Mandi Dalam",
+          "Kulkas Mini"
+        ],
+        "kapasitas": "3 Orang",
+        "kasur": "1 King Bed + 1 Single Bed"
+      }
+    ],
+    "voucher": [
+      {
+        "judul": "Diskon Ekstra Bahagia",
+        "deskripsi": "Gunakan voucher ini dan rasakan sensasi hemat luar biasa.",
+        "syarat": "Berlaku untuk semua pengguna aktif, tanpa batas nominal minim.",
+        "potongan": "25%",
+        "kode_voucher": "BAHAGIA25"
+      }
+    ],
+    "sorotan": [
+      "Fasilitas Lengkap",
+      "Pemandangan Eksotis",
+      "Akses Mudah & Strategis",
+      "Harga Sangat Terjangkau"
+    ],
+    "testimoni": [
+      {
+        "user_id": "u1",
+        "rating": 5,
+        "ulasan": "Luar biasa! Fasilitasnya sangat bagus dan pemandangannya memukau.",
+        "date": "15/04/2026",
+        "lindungi": true
+      },
+      {
+        "user_id": "u2",
+        "rating": 4,
+        "ulasan": "Tempatnya asik banget buat kumpul-kumpul bareng keluarga.",
+        "date": "18/04/2026",
+        "lindungi": false
+      }
+    ]
+  },
+  {
+    "id": "PNG-0008",
+    "name": "Resort Bintang Lima Asri",
+    "category": "Resort Mewah",
+    "rating": 4.8,
+    "reviews": 405,
+    "image": "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Wanayasa",
+    "description": "Layanan kelas eksekutif dengan kolam renang infinity menghadap bukit.",
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "importantInfos": [
+      {
+        "label": "Jam Operasional",
+        "keterangan": "Setiap hari 08:00 - 20:00"
+      },
+      {
+        "label": "Tiket",
+        "keterangan": "Gratis / Sesuai Layanan"
+      }
+    ],
+    "kamar": [
+      {
+        "id": "kmr1",
+        "nama": "Suite Mewah Nyaman",
+        "gambar": [
+          "https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=2070&auto=format&fit=crop"
+        ],
+        "harga_normal": 750000,
+        "harga_promo": 500000,
+        "fasilitas": [
+          "Smart TV",
+          "AC Premium",
+          "Kamar Mandi Dalam",
+          "Kulkas Mini"
+        ],
+        "kapasitas": "3 Orang",
+        "kasur": "1 King Bed + 1 Single Bed"
+      }
+    ],
+    "voucher": [
+      {
+        "judul": "Diskon Ekstra Bahagia",
+        "deskripsi": "Gunakan voucher ini dan rasakan sensasi hemat luar biasa.",
+        "syarat": "Berlaku untuk semua pengguna aktif, tanpa batas nominal minim.",
+        "potongan": "25%",
+        "kode_voucher": "BAHAGIA25"
+      }
+    ],
+    "sorotan": [
+      "Fasilitas Lengkap",
+      "Pemandangan Eksotis",
+      "Akses Mudah & Strategis",
+      "Harga Sangat Terjangkau"
+    ],
+    "testimoni": [
+      {
+        "user_id": "u1",
+        "rating": 5,
+        "ulasan": "Luar biasa! Fasilitasnya sangat bagus dan pemandangannya memukau.",
+        "date": "15/04/2026",
+        "lindungi": true
+      },
+      {
+        "user_id": "u2",
+        "rating": 4,
+        "ulasan": "Tempatnya asik banget buat kumpul-kumpul bareng keluarga.",
+        "date": "18/04/2026",
+        "lindungi": false
+      }
+    ]
+  }
+]

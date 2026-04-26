@@ -1,0 +1,620 @@
+[
+  {
+    "id": "WST-0001",
+    "name": "Waduk Jatiluhur",
+    "category": "Wisata Alam",
+    "rating": 4.8,
+    "reviews": 1245,
+    "image": "https://images.unsplash.com/photo-1505159940484-eb2b9f2588e2?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Jatiluhur",
+    "importantInfos": [
+      {
+        "label": "Waktu Terbaik",
+        "keterangan": "Datang pada pagi atau sore hari untuk pemandangan terbaik menghindari terik matahari."
+      },
+      {
+        "label": "Saran Tambahan",
+        "keterangan": "Bawa bekal air minum dan selalu jaga kebersihan area wisata dengan membuang sampah pada tempatnya."
+      }
+    ],
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "harga_normal": 25000,
+    "harga_promosi": 20000,
+    "satuan": "Orang",
+    "testimoni": [
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 5,
+        "ulasan": "Tempat yang sangat luar biasa! Fasilitas lengkap dan pemandangan memukau. Sangat direkomendasikan.",
+        "lindungi": true
+      },
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 4,
+        "ulasan": "Pelayanan ramah dan bersih. Harga yang ditawarkan juga sangat sepadan.",
+        "lindungi": false
+      },
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 5,
+        "ulasan": "Pengalaman tak terlupakan. Akses menuju lokasi sangat mudah. Pasti kembali lagi!",
+        "lindungi": false
+      }
+    ],
+    "deskripsi": "Pusat kegiatan yang sangat menarik, memiliki pesona alam dan fasilitas modern. Cocok untuk semua kalangan usia dan memberikan pengalaman luar biasa, pasti menjadi destinasi terbaik Anda di Purwakarta.",
+    "fasilitas": [
+      "Area Parkir Kendaraan Luas",
+      "Mushola & Tempat Ibadah",
+      "Toilet / Kamar Mandi Bersih",
+      "Food Court / Area Makan"
+    ],
+    "daya_tarik": [
+      "Fasilitas Lengkap",
+      "Pemandangan Eksotis",
+      "Akses Mudah & Strategis",
+      "Harga Sangat Terjangkau"
+    ],
+    "kontak": [
+      {
+        "kontak": {
+          "website": [
+            "https://sotosadanglama.id"
+          ],
+          "social_media": {
+            "instagram": [
+              "https://instagram.com/soto.sadang.lama"
+            ],
+            "facebook": [
+              "https://facebook.com/sotosadanglama"
+            ]
+          },
+          "pesan": {
+            "whatsapp": [
+              "+6281234445555"
+            ]
+          },
+          "email": [
+            "cs@sotosadang.id"
+          ],
+          "phone": [
+            "+62264111111"
+          ]
+        }
+      }
+    ],
+    "voucher": [
+      {
+        "judul": "Diskon Flash Sale",
+        "deskripsi": "Dapatkan potongan harga hingga 20% untuk pemesanan hari ini.",
+        "syarat": "Minimal pembelian 1 item",
+        "potongan": "20%",
+        "kode_voucher": "PLERED20"
+      }
+    ]
+  },
+  {
+    "id": "WST-0003",
+    "name": "Gunung Parang",
+    "category": "Wisata Ekstrem",
+    "rating": 4.7,
+    "reviews": 830,
+    "image": "https://images.unsplash.com/photo-1522163182402-834f871fd851?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Tegalwaru",
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "importantInfos": [
+      {
+        "label": "Jam Operasional",
+        "keterangan": "Setiap hari 08:00 - 20:00"
+      },
+      {
+        "label": "Tiket",
+        "keterangan": "Gratis / Sesuai Layanan"
+      }
+    ],
+    "harga_normal": 155000,
+    "harga_promosi": 150000,
+    "satuan": "Orang",
+    "testimoni": [
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 5,
+        "ulasan": "Tempat yang sangat luar biasa! Fasilitas lengkap dan pemandangan memukau. Sangat direkomendasikan.",
+        "lindungi": true
+      },
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 4,
+        "ulasan": "Pelayanan ramah dan bersih. Harga yang ditawarkan juga sangat sepadan.",
+        "lindungi": false
+      },
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 5,
+        "ulasan": "Pengalaman tak terlupakan. Akses menuju lokasi sangat mudah. Pasti kembali lagi!",
+        "lindungi": false
+      }
+    ],
+    "deskripsi": "Pusat kegiatan yang sangat menarik, memiliki pesona alam dan fasilitas modern. Cocok untuk semua kalangan usia dan memberikan pengalaman luar biasa, pasti menjadi destinasi terbaik Anda di Purwakarta.",
+    "fasilitas": [
+      "Area Parkir Kendaraan Luas",
+      "Mushola & Tempat Ibadah",
+      "Toilet / Kamar Mandi Bersih",
+      "Food Court / Area Makan"
+    ],
+    "daya_tarik": [
+      "Fasilitas Lengkap",
+      "Pemandangan Eksotis",
+      "Akses Mudah & Strategis",
+      "Harga Sangat Terjangkau"
+    ],
+    "kontak": [
+      {
+        "kontak": {
+          "website": [
+            "https://sotosadanglama.id"
+          ],
+          "social_media": {
+            "instagram": [
+              "https://instagram.com/soto.sadang.lama"
+            ],
+            "facebook": [
+              "https://facebook.com/sotosadanglama"
+            ]
+          },
+          "pesan": {
+            "whatsapp": [
+              "+6281234445555"
+            ]
+          },
+          "email": [
+            "cs@sotosadang.id"
+          ],
+          "phone": [
+            "+62264111111"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "WST-0004",
+    "name": "Taman Air Mancur Sri Baduga",
+    "category": "Wisata Keluarga",
+    "rating": 4.8,
+    "reviews": 3100,
+    "image": "https://images.unsplash.com/photo-1543083477-4f785aeafaa9?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Pusat%20Kota",
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "importantInfos": [
+      {
+        "label": "Jam Operasional",
+        "keterangan": "Setiap hari 08:00 - 20:00"
+      },
+      {
+        "label": "Tiket",
+        "keterangan": "Gratis / Sesuai Layanan"
+      }
+    ],
+    "harga_normal": 0,
+    "harga_promosi": 0,
+    "satuan": "Gratis",
+    "testimoni": [
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 5,
+        "ulasan": "Tempat yang sangat luar biasa! Fasilitas lengkap dan pemandangan memukau. Sangat direkomendasikan.",
+        "lindungi": true
+      },
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 4,
+        "ulasan": "Pelayanan ramah dan bersih. Harga yang ditawarkan juga sangat sepadan.",
+        "lindungi": false
+      },
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 5,
+        "ulasan": "Pengalaman tak terlupakan. Akses menuju lokasi sangat mudah. Pasti kembali lagi!",
+        "lindungi": false
+      }
+    ],
+    "deskripsi": "Pusat kegiatan yang sangat menarik, memiliki pesona alam dan fasilitas modern. Cocok untuk semua kalangan usia dan memberikan pengalaman luar biasa, pasti menjadi destinasi terbaik Anda di Purwakarta.",
+    "fasilitas": [
+      "Area Parkir Kendaraan Luas",
+      "Mushola & Tempat Ibadah",
+      "Toilet / Kamar Mandi Bersih",
+      "Food Court / Area Makan"
+    ],
+    "daya_tarik": [
+      "Fasilitas Lengkap",
+      "Pemandangan Eksotis",
+      "Akses Mudah & Strategis",
+      "Harga Sangat Terjangkau"
+    ],
+    "kontak": [
+      {
+        "kontak": {
+          "website": [
+            "https://sotosadanglama.id"
+          ],
+          "social_media": {
+            "instagram": [
+              "https://instagram.com/soto.sadang.lama"
+            ],
+            "facebook": [
+              "https://facebook.com/sotosadanglama"
+            ]
+          },
+          "pesan": {
+            "whatsapp": [
+              "+6281234445555"
+            ]
+          },
+          "email": [
+            "cs@sotosadang.id"
+          ],
+          "phone": [
+            "+62264111111"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "WST-0005",
+    "name": "Giri Tirta Kahuripan",
+    "category": "Resort Wisata",
+    "rating": 4.6,
+    "reviews": 512,
+    "image": "https://images.unsplash.com/photo-1582610116397-edb318620f90?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Wanayasa",
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "importantInfos": [
+      {
+        "label": "Jam Operasional",
+        "keterangan": "Setiap hari 08:00 - 20:00"
+      },
+      {
+        "label": "Tiket",
+        "keterangan": "Gratis / Sesuai Layanan"
+      }
+    ],
+    "harga_normal": 55000,
+    "harga_promosi": 50000,
+    "satuan": "Orang",
+    "testimoni": [
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 5,
+        "ulasan": "Tempat yang sangat luar biasa! Fasilitas lengkap dan pemandangan memukau. Sangat direkomendasikan.",
+        "lindungi": true
+      },
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 4,
+        "ulasan": "Pelayanan ramah dan bersih. Harga yang ditawarkan juga sangat sepadan.",
+        "lindungi": false
+      },
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 5,
+        "ulasan": "Pengalaman tak terlupakan. Akses menuju lokasi sangat mudah. Pasti kembali lagi!",
+        "lindungi": false
+      }
+    ],
+    "deskripsi": "Pusat kegiatan yang sangat menarik, memiliki pesona alam dan fasilitas modern. Cocok untuk semua kalangan usia dan memberikan pengalaman luar biasa, pasti menjadi destinasi terbaik Anda di Purwakarta.",
+    "fasilitas": [
+      "Area Parkir Kendaraan Luas",
+      "Mushola & Tempat Ibadah",
+      "Toilet / Kamar Mandi Bersih",
+      "Food Court / Area Makan"
+    ],
+    "daya_tarik": [
+      "Fasilitas Lengkap",
+      "Pemandangan Eksotis",
+      "Akses Mudah & Strategis",
+      "Harga Sangat Terjangkau"
+    ],
+    "kontak": [
+      {
+        "kontak": {
+          "website": [
+            "https://sotosadanglama.id"
+          ],
+          "social_media": {
+            "instagram": [
+              "https://instagram.com/soto.sadang.lama"
+            ],
+            "facebook": [
+              "https://facebook.com/sotosadanglama"
+            ]
+          },
+          "pesan": {
+            "whatsapp": [
+              "+6281234445555"
+            ]
+          },
+          "email": [
+            "cs@sotosadang.id"
+          ],
+          "phone": [
+            "+62264111111"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "WST-0006",
+    "name": "Curug Cipurut",
+    "category": "Air Terjun",
+    "rating": 4.5,
+    "reviews": 320,
+    "image": "https://images.unsplash.com/photo-1519098715367-7bf01438b4d0?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Wanayasa",
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "importantInfos": [
+      {
+        "label": "Jam Operasional",
+        "keterangan": "Setiap hari 08:00 - 20:00"
+      },
+      {
+        "label": "Tiket",
+        "keterangan": "Gratis / Sesuai Layanan"
+      }
+    ],
+    "harga_normal": 20000,
+    "harga_promosi": 15000,
+    "satuan": "Orang",
+    "testimoni": [
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 5,
+        "ulasan": "Tempat yang sangat luar biasa! Fasilitas lengkap dan pemandangan memukau. Sangat direkomendasikan.",
+        "lindungi": true
+      },
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 4,
+        "ulasan": "Pelayanan ramah dan bersih. Harga yang ditawarkan juga sangat sepadan.",
+        "lindungi": false
+      },
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 5,
+        "ulasan": "Pengalaman tak terlupakan. Akses menuju lokasi sangat mudah. Pasti kembali lagi!",
+        "lindungi": false
+      }
+    ],
+    "deskripsi": "Pusat kegiatan yang sangat menarik, memiliki pesona alam dan fasilitas modern. Cocok untuk semua kalangan usia dan memberikan pengalaman luar biasa, pasti menjadi destinasi terbaik Anda di Purwakarta.",
+    "fasilitas": [
+      "Area Parkir Kendaraan Luas",
+      "Mushola & Tempat Ibadah",
+      "Toilet / Kamar Mandi Bersih",
+      "Food Court / Area Makan"
+    ],
+    "daya_tarik": [
+      "Fasilitas Lengkap",
+      "Pemandangan Eksotis",
+      "Akses Mudah & Strategis",
+      "Harga Sangat Terjangkau"
+    ],
+    "kontak": [
+      {
+        "kontak": {
+          "website": [
+            "https://sotosadanglama.id"
+          ],
+          "social_media": {
+            "instagram": [
+              "https://instagram.com/soto.sadang.lama"
+            ],
+            "facebook": [
+              "https://facebook.com/sotosadanglama"
+            ]
+          },
+          "pesan": {
+            "whatsapp": [
+              "+6281234445555"
+            ]
+          },
+          "email": [
+            "cs@sotosadang.id"
+          ],
+          "phone": [
+            "+62264111111"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "WST-0007",
+    "name": "Cikao Park",
+    "category": "Rekreasi",
+    "rating": 4.7,
+    "reviews": 1100,
+    "image": "https://images.unsplash.com/photo-1510255866175-9b2f3a61fba2?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Jatiluhur",
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "importantInfos": [
+      {
+        "label": "Jam Operasional",
+        "keterangan": "Setiap hari 08:00 - 20:00"
+      },
+      {
+        "label": "Tiket",
+        "keterangan": "Gratis / Sesuai Layanan"
+      }
+    ],
+    "harga_normal": 40000,
+    "harga_promosi": 35000,
+    "satuan": "Orang",
+    "testimoni": [
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 5,
+        "ulasan": "Tempat yang sangat luar biasa! Fasilitas lengkap dan pemandangan memukau. Sangat direkomendasikan.",
+        "lindungi": true
+      },
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 4,
+        "ulasan": "Pelayanan ramah dan bersih. Harga yang ditawarkan juga sangat sepadan.",
+        "lindungi": false
+      },
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 5,
+        "ulasan": "Pengalaman tak terlupakan. Akses menuju lokasi sangat mudah. Pasti kembali lagi!",
+        "lindungi": false
+      }
+    ],
+    "deskripsi": "Pusat kegiatan yang sangat menarik, memiliki pesona alam dan fasilitas modern. Cocok untuk semua kalangan usia dan memberikan pengalaman luar biasa, pasti menjadi destinasi terbaik Anda di Purwakarta.",
+    "fasilitas": [
+      "Area Parkir Kendaraan Luas",
+      "Mushola & Tempat Ibadah",
+      "Toilet / Kamar Mandi Bersih",
+      "Food Court / Area Makan"
+    ],
+    "daya_tarik": [
+      "Fasilitas Lengkap",
+      "Pemandangan Eksotis",
+      "Akses Mudah & Strategis",
+      "Harga Sangat Terjangkau"
+    ],
+    "kontak": [
+      {
+        "kontak": {
+          "website": [
+            "https://sotosadanglama.id"
+          ],
+          "social_media": {
+            "instagram": [
+              "https://instagram.com/soto.sadang.lama"
+            ],
+            "facebook": [
+              "https://facebook.com/sotosadanglama"
+            ]
+          },
+          "pesan": {
+            "whatsapp": [
+              "+6281234445555"
+            ]
+          },
+          "email": [
+            "cs@sotosadang.id"
+          ],
+          "phone": [
+            "+62264111111"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "WST-0008",
+    "name": "Kampung Tajur",
+    "category": "Desa Wisata",
+    "rating": 4.9,
+    "reviews": 210,
+    "image": "https://images.unsplash.com/photo-1510255866175-9b2f3a61fba2?q=80&w=800&auto=format&fit=crop",
+    "location": "https://maps.google.com/maps?q=Bojong",
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "importantInfos": [
+      {
+        "label": "Jam Operasional",
+        "keterangan": "Setiap hari 08:00 - 20:00"
+      },
+      {
+        "label": "Tiket",
+        "keterangan": "Gratis / Sesuai Layanan"
+      }
+    ],
+    "harga_normal": 0,
+    "harga_promosi": 0,
+    "satuan": "Gratis",
+    "testimoni": [
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 5,
+        "ulasan": "Tempat yang sangat luar biasa! Fasilitas lengkap dan pemandangan memukau. Sangat direkomendasikan.",
+        "lindungi": true
+      },
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 4,
+        "ulasan": "Pelayanan ramah dan bersih. Harga yang ditawarkan juga sangat sepadan.",
+        "lindungi": false
+      },
+      {
+        "date": "18/04/2026",
+        "user_id": "AKN-0001",
+        "rating": 5,
+        "ulasan": "Pengalaman tak terlupakan. Akses menuju lokasi sangat mudah. Pasti kembali lagi!",
+        "lindungi": false
+      }
+    ],
+    "deskripsi": "Pusat kegiatan yang sangat menarik, memiliki pesona alam dan fasilitas modern. Cocok untuk semua kalangan usia dan memberikan pengalaman luar biasa, pasti menjadi destinasi terbaik Anda di Purwakarta.",
+    "fasilitas": [
+      "Area Parkir Kendaraan Luas",
+      "Mushola & Tempat Ibadah",
+      "Toilet / Kamar Mandi Bersih",
+      "Food Court / Area Makan"
+    ],
+    "daya_tarik": [
+      "Fasilitas Lengkap",
+      "Pemandangan Eksotis",
+      "Akses Mudah & Strategis",
+      "Harga Sangat Terjangkau"
+    ],
+    "kontak": [
+      {
+        "kontak": {
+          "website": [
+            "https://sotosadanglama.id"
+          ],
+          "social_media": {
+            "instagram": [
+              "https://instagram.com/soto.sadang.lama"
+            ],
+            "facebook": [
+              "https://facebook.com/sotosadanglama"
+            ]
+          },
+          "pesan": {
+            "whatsapp": [
+              "+6281234445555"
+            ]
+          },
+          "email": [
+            "cs@sotosadang.id"
+          ],
+          "phone": [
+            "+62264111111"
+          ]
+        }
+      }
+    ]
+  }
+]

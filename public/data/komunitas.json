@@ -1,0 +1,222 @@
+[
+  {
+    "id": "KMT-0001",
+    "author": "Budi Santoso",
+    "avatar": "https://images.unsplash.com/photo-1599566150163-29194dcaad36?q=80&w=150&auto=format&fit=crop",
+    "time": "2 jam yang lalu",
+    "content": "Teman-teman, cek artikel menarik tentang potensi wisata tersembunyi di Purwakarta ini! Ada yang pernah ke tempat-tempat yang disebut di sini?",
+    "tag": "Diskusi",
+    "likes": 24,
+    "comments": 12,
+    "linkPreview": {
+      "title": "5 Surga Tersembunyi di Pelosok Purwakarta",
+      "domain": "wisata-jabar.id",
+      "image": "https://images.unsplash.com/photo-1470071131384-001b85755b36?q=80&w=400&auto=format&fit=crop"
+    },
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "nama": "Koleksi Hebat Purwakarta",
+    "kategori": "Kategori Andalan Unggulan",
+    "harga": "Data harga belum diset",
+    "lokasi": "https://maps.google.com/maps?q=Jl.%20Alternatif%20Kawasan%20Purwakarta%20No.%201%2C%20Jawa%20Barat",
+    "deskripsi": "Pusat kegiatan yang sangat menarik, memiliki pesona alam dan fasilitas modern. Cocok untuk semua kalangan usia dan memberikan pengalaman luar biasa, pasti menjadi destinasi terbaik Anda di Purwakarta.",
+    "sorotan": [
+      "Fasilitas Lengkap",
+      "Pemandangan Eksotis",
+      "Akses Mudah & Strategis",
+      "Harga Sangat Terjangkau"
+    ],
+    "informasi_penting": [
+      "Buka setiap hari 08:00 - 22:00 WIB",
+      "Dilarang membuang sampah sembarangan",
+      "Harap menjaga kebersihan dan ketertiban area"
+    ],
+    "jadwal_kumpul": "Data jadwal kumpul belum diset",
+    "pengurus": "Data pengurus belum diset",
+    "galeri_kegiatan": "Data galeri kegiatan belum diset",
+    "fasilitas": [
+      "Area Parkir Kendaraan Luas",
+      "Mushola & Tempat Ibadah",
+      "Toilet / Kamar Mandi Bersih",
+      "Food Court / Area Makan"
+    ],
+    "testimoni": [
+      {
+        "user_id": "u1",
+        "rating": 5,
+        "ulasan": "Luar biasa! Fasilitasnya sangat bagus dan pemandangannya memukau.",
+        "date": "15/04/2026",
+        "lindungi": true
+      },
+      {
+        "user_id": "u2",
+        "rating": 4,
+        "ulasan": "Tempatnya asik banget buat kumpul-kumpul bareng keluarga.",
+        "date": "18/04/2026",
+        "lindungi": false
+      }
+    ],
+    "location": "https://maps.google.com/maps?q=Jl.%20Alternatif%20Kawasan%20Purwakarta%20No.%201%2C%20Jawa%20Barat"
+  },
+  {
+    "id": "KMT-0002",
+    "author": "Siti Aminah",
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150&auto=format&fit=crop",
+    "time": "5 jam yang lalu",
+    "content": "Dibutuhkan segera untuk mengisi posisi kasir di cabang baru kami daerah Sadang. Khusus berdomisili di Purwakarta, silahkan kirim CV ya!",
+    "tag": "Lowongan",
+    "likes": 8,
+    "comments": 3,
+    "company": "Kopi Susu Senja",
+    "position": "Kasir & Barista (Part-Time)",
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "nama": "Koleksi Hebat Purwakarta",
+    "kategori": "Kategori Andalan Unggulan",
+    "harga": "Data harga belum diset",
+    "lokasi": "https://maps.google.com/maps?q=Jl.%20Alternatif%20Kawasan%20Purwakarta%20No.%201%2C%20Jawa%20Barat",
+    "deskripsi": "Pusat kegiatan yang sangat menarik, memiliki pesona alam dan fasilitas modern. Cocok untuk semua kalangan usia dan memberikan pengalaman luar biasa, pasti menjadi destinasi terbaik Anda di Purwakarta.",
+    "sorotan": [
+      "Fasilitas Lengkap",
+      "Pemandangan Eksotis",
+      "Akses Mudah & Strategis",
+      "Harga Sangat Terjangkau"
+    ],
+    "informasi_penting": [
+      "Buka setiap hari 08:00 - 22:00 WIB",
+      "Dilarang membuang sampah sembarangan",
+      "Harap menjaga kebersihan dan ketertiban area"
+    ],
+    "jadwal_kumpul": "Data jadwal kumpul belum diset",
+    "pengurus": "Data pengurus belum diset",
+    "galeri_kegiatan": "Data galeri kegiatan belum diset",
+    "fasilitas": [
+      "Area Parkir Kendaraan Luas",
+      "Mushola & Tempat Ibadah",
+      "Toilet / Kamar Mandi Bersih",
+      "Food Court / Area Makan"
+    ],
+    "testimoni": [
+      {
+        "user_id": "u1",
+        "rating": 5,
+        "ulasan": "Luar biasa! Fasilitasnya sangat bagus dan pemandangannya memukau.",
+        "date": "15/04/2026",
+        "lindungi": true
+      },
+      {
+        "user_id": "u2",
+        "rating": 4,
+        "ulasan": "Tempatnya asik banget buat kumpul-kumpul bareng keluarga.",
+        "date": "18/04/2026",
+        "lindungi": false
+      }
+    ],
+    "location": "https://maps.google.com/maps?q=Jl.%20Alternatif%20Kawasan%20Purwakarta%20No.%201%2C%20Jawa%20Barat"
+  },
+  {
+    "id": "KMT-0003",
+    "author": "Komunitas Fotografi Purwakarta",
+    "avatar": "https://images.unsplash.com/photo-1516815231560-8f41ec531527?q=80&w=150&auto=format&fit=crop",
+    "time": "1 hari yang lalu",
+    "content": "Hunting foto bareng yuk minggu depan di Waduk Jatiluhur! Terbuka untuk umum dan gratis. Kumpul di pintu masuk Waduk.",
+    "tag": "Event",
+    "likes": 156,
+    "comments": 45,
+    "eventDate": "24/04/2026",
+    "location": "https://maps.google.com/maps?q=Waduk%20Jatiluhur",
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "nama": "Koleksi Hebat Purwakarta",
+    "kategori": "Kategori Andalan Unggulan",
+    "harga": "Data harga belum diset",
+    "deskripsi": "Pusat kegiatan yang sangat menarik, memiliki pesona alam dan fasilitas modern. Cocok untuk semua kalangan usia dan memberikan pengalaman luar biasa, pasti menjadi destinasi terbaik Anda di Purwakarta.",
+    "sorotan": [
+      "Fasilitas Lengkap",
+      "Pemandangan Eksotis",
+      "Akses Mudah & Strategis",
+      "Harga Sangat Terjangkau"
+    ],
+    "informasi_penting": [
+      "Buka setiap hari 08:00 - 22:00 WIB",
+      "Dilarang membuang sampah sembarangan",
+      "Harap menjaga kebersihan dan ketertiban area"
+    ],
+    "jadwal_kumpul": "Data jadwal kumpul belum diset",
+    "pengurus": "Data pengurus belum diset",
+    "galeri_kegiatan": "Data galeri kegiatan belum diset",
+    "fasilitas": [
+      "Area Parkir Kendaraan Luas",
+      "Mushola & Tempat Ibadah",
+      "Toilet / Kamar Mandi Bersih",
+      "Food Court / Area Makan"
+    ],
+    "testimoni": [
+      {
+        "user_id": "u1",
+        "rating": 5,
+        "ulasan": "Luar biasa! Fasilitasnya sangat bagus dan pemandangannya memukau.",
+        "date": "15/04/2026",
+        "lindungi": true
+      },
+      {
+        "user_id": "u2",
+        "rating": 4,
+        "ulasan": "Tempatnya asik banget buat kumpul-kumpul bareng keluarga.",
+        "date": "18/04/2026",
+        "lindungi": false
+      }
+    ]
+  },
+  {
+    "id": "KMT-0004",
+    "author": "Ahmad Dani",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&auto=format&fit=crop",
+    "time": "2 hari yang lalu",
+    "content": "WTS Simping Kaum Asli rasa kencur dan keju. Kualitas dijamin renyah dan baru produksi hari ini. Minat bisa langsung DM atau WA (ada di bio).",
+    "tag": "Jual Beli",
+    "likes": 45,
+    "comments": 21,
+    "price": "15000/bungkus",
+    "image": "https://images.unsplash.com/photo-1599598425947-330026e6ae8e?q=80&w=500&auto=format&fit=crop",
+    "video": "https://www.youtube.com/watch?v=yP5P8bW_T6w",
+    "nama": "Koleksi Hebat Purwakarta",
+    "kategori": "Kategori Andalan Unggulan",
+    "lokasi": "https://maps.google.com/maps?q=Jl.%20Alternatif%20Kawasan%20Purwakarta%20No.%201%2C%20Jawa%20Barat",
+    "deskripsi": "Pusat kegiatan yang sangat menarik, memiliki pesona alam dan fasilitas modern. Cocok untuk semua kalangan usia dan memberikan pengalaman luar biasa, pasti menjadi destinasi terbaik Anda di Purwakarta.",
+    "sorotan": [
+      "Fasilitas Lengkap",
+      "Pemandangan Eksotis",
+      "Akses Mudah & Strategis",
+      "Harga Sangat Terjangkau"
+    ],
+    "informasi_penting": [
+      "Buka setiap hari 08:00 - 22:00 WIB",
+      "Dilarang membuang sampah sembarangan",
+      "Harap menjaga kebersihan dan ketertiban area"
+    ],
+    "jadwal_kumpul": "Data jadwal kumpul belum diset",
+    "pengurus": "Data pengurus belum diset",
+    "galeri_kegiatan": "Data galeri kegiatan belum diset",
+    "fasilitas": [
+      "Area Parkir Kendaraan Luas",
+      "Mushola & Tempat Ibadah",
+      "Toilet / Kamar Mandi Bersih",
+      "Food Court / Area Makan"
+    ],
+    "testimoni": [
+      {
+        "user_id": "u1",
+        "rating": 5,
+        "ulasan": "Luar biasa! Fasilitasnya sangat bagus dan pemandangannya memukau.",
+        "date": "15/04/2026",
+        "lindungi": true
+      },
+      {
+        "user_id": "u2",
+        "rating": 4,
+        "ulasan": "Tempatnya asik banget buat kumpul-kumpul bareng keluarga.",
+        "date": "18/04/2026",
+        "lindungi": false
+      }
+    ],
+    "location": "https://maps.google.com/maps?q=Jl.%20Alternatif%20Kawasan%20Purwakarta%20No.%201%2C%20Jawa%20Barat"
+  }
+]

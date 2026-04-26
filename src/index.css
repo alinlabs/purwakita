@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-purwa-green: #10b981; /* Emerald 500 */
+  --color-purwa-green-dark: #047857; /* Emerald 700 */
+  --color-purwa-blue: #3b82f6; /* Blue 500 */
+  --color-purwa-blue-dark: #1d4ed8; /* Blue 700 */
+  --color-purwa-accent: #f59e0b; /* Amber 500 */
+  
+  --color-background: #f8fafc; /* Slate 50 */
+  --color-surface: #ffffff;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-y: scroll; /* Force vertical scrollbar globally to prevent layout shift */
+    overflow-x: hidden; /* Guarantee no horizontal scrollbar root-wide */
+    scrollbar-gutter: stable; /* Reserve space for scrollbar so content does not jump */
+  }
+  
+  /* When modals are open we completely hide overflow */
+  html.no-scroll {
+    overflow: hidden !important;
+  }
+  html.no-scroll body {
+    overflow: hidden !important;
+    touch-action: none;
+    overscroll-behavior: none;
+  }
+  
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased transition-colors duration-300;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden; /* Prevent horizontal scrolling entirely */
+  }
+  ::selection {
+    @apply bg-purwa-green/30 text-purwa-green-dark;
+  }
+}
+
+@layer utilities {
+  .shadow-soft {
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+  }
+  .shadow-soft-lg {
+    box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.08);
+  }
+  .animate-marquee-slow {
+    animation: marquee-scroll 12s linear infinite;
+  }
+  
+  @media (min-width: 768px) {
+    .animate-marquee-slow {
+      animation: none !important;
+      transform: none !important;
+    }
+  }
+}
+
+@keyframes marquee-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Minimal Scrollbar Styles Globally */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.35); /* Slate-400 slightly transparent */
+  border-radius: 100px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(107, 114, 128, 0.7); /* Slate-500 hover */
+}
+
+/* Custom transparent scrollbar for inner scrollable sections */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.2);
+  border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(156, 163, 175, 0.4);
+}
+
+/* For Firefox universally */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(156, 163, 175, 0.4) transparent;
+}
+
+/* Hide scrollbar for horizontal scroll areas but keep functionality */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Specifically for AI Chat Area */
+.ai-chat-area::-webkit-scrollbar {
+  display: none;
+}
+.ai-chat-area {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* --- THEME: DARK --- */
+.theme-dark body {
+  @apply bg-slate-900 text-slate-100;
+}
+.theme-dark .bg-white {
+  @apply bg-slate-800 border-slate-700;
+}
+.theme-dark .bg-slate-50 {
+  @apply bg-slate-900;
+}
+.theme-dark .text-slate-800 {
+  @apply text-slate-100;
+}
+.theme-dark .text-slate-700 {
+  @apply text-slate-200;
+}
+.theme-dark .text-slate-600, .theme-dark .text-slate-500 {
+  @apply text-slate-400;
+}
+.theme-dark .border-slate-100, .theme-dark .border-slate-200 {
+  @apply border-slate-700;
+}
+
+/* --- THEME: KHAS PURWAKARTA (Brown/Aesthetic Accent) --- */
+.theme-purwakarta {
+  --color-purwa-green: #5C4C3C; /* Dark Brown (Theme main accent) */
+  --color-purwa-green-dark: #2F241B; /* Deeper Brown */
+  --color-purwa-blue: #5C4C3C; /* Used for mobile hero background */
+  --color-purwa-blue-dark: #2F241B; 
+  --color-purwa-accent: #2F241B;
+}
+
+/* Override dynamically injected category colors to use dark brown background and white icons */
+.theme-purwakarta .bg-emerald-100,
+.theme-purwakarta .bg-orange-100,
+.theme-purwakarta .bg-blue-100,
+.theme-purwakarta .bg-pink-100,
+.theme-purwakarta .bg-amber-100,
+.theme-purwakarta .bg-purple-100,
+.theme-purwakarta .bg-indigo-100,
+.theme-purwakarta .bg-teal-100 {
+  background-color: #5C4C3C !important;
+}
+
+.theme-purwakarta .text-emerald-600,
+.theme-purwakarta .text-orange-600,
+.theme-purwakarta .text-blue-600,
+.theme-purwakarta .text-pink-600,
+.theme-purwakarta .text-amber-600,
+.theme-purwakarta .text-purple-600,
+.theme-purwakarta .text-indigo-600,
+.theme-purwakarta .text-teal-600 {
+  color: #fff !important;
+}
+
+/* Make images slightly aesthetic in Purwakarta theme */
+.theme-purwakarta img:not(.rounded-full) {
+  filter: grayscale(20%) contrast(105%);
+}
+
+/* Custom Purwakarta overrides for Detail Sections */
+.theme-purwakarta .purwa-icon-badge {
+  background-image: none !important;
+  background-color: var(--color-purwa-green) !important;
+  border-color: var(--color-purwa-green-dark) !important;
+  color: #ffffff !important;
+}
+
+.theme-purwakarta .purwa-icon {
+  color: #ffffff !important;
+}
+
+/* Info Penting Cards */
+.theme-purwakarta .purwa-info-card {
+  background-color: rgba(92, 76, 60, 0.05) !important;
+  border-color: rgba(92, 76, 60, 0.2) !important;
+}
+.theme-purwakarta .purwa-info-card:hover {
+  box-shadow: 0 8px 25px rgba(92, 76, 60, 0.15) !important;
+}
+
+.theme-purwakarta .purwa-info-dot {
+  background-color: var(--color-purwa-green) !important;
+  box-shadow: 0 0 8px rgba(92, 76, 60, 0.6) !important;
+}
+
+.theme-purwakarta .purwa-info-text-title {
+  color: var(--color-purwa-green) !important;
+}
+
+.theme-purwakarta .purwa-info-text-body {
+  color: var(--color-purwa-green-dark) !important;
+}
+
+/* Fasilitas Cards */
+.theme-purwakarta .purwa-fasilitas-card:hover {
+  border-color: var(--color-purwa-green) !important;
+}
+
+.theme-purwakarta .purwa-fasilitas-icon-wrapper {
+  background-color: rgba(92, 76, 60, 0.1) !important;
+}
+.theme-purwakarta .purwa-fasilitas-card:hover .purwa-fasilitas-icon-wrapper {
+  background-color: var(--color-purwa-green) !important;
+}
+
+.theme-purwakarta .purwa-fasilitas-icon {
+  color: var(--color-purwa-green) !important;
+}
+.theme-purwakarta .purwa-fasilitas-card:hover .purwa-fasilitas-icon {
+  color: #ffffff !important;
+}

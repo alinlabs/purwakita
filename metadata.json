@@ -1,0 +1,9 @@
+{
+  "name": "Remix: Remix: PURWAKITA",
+  "description": "Digital Ecosystem of Purwakarta - Super app for tourism, culinary, marketplace, and community.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
